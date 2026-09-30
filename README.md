@@ -20,14 +20,22 @@ plugin on [ClawHub](https://clawhub.ai) — see [Production](#openclaw-plugin).
 ### 30-second example
 
 ```python
-from yantrikos import BaseTool, Tier, register
+from yantrikos import BaseTool, ToolResult, Tier, register
 
 @register
 class FileReadTool(BaseTool):
     name = "file_read"
     descriptions = {
-        Tier.S:  "Read file",                                     # 1.5B model
-        Tier.XL: "Read file with line numbers, offset, encoding",  # GPT-4o
+        Tier.S:  "Read file",                                      # 1.5B model
+        Tier.M:  "Read a file from disk",
+        Tier.L:  "Read file with encoding control",
+        Tier.XL: "Read file with line numbers, offset, encoding",   # GPT-4o
+    }
+    parameters = {
+        Tier.S:  {"path": str},
+        Tier.M:  {"path": str},
+        Tier.L:  {"path": str},
+        Tier.XL: {"path": str, "offset": int, "limit": int},
     }
     def execute(self, input: dict, tier: Tier) -> ToolResult:
         return ToolResult.ok(open(input["path"]).read())
