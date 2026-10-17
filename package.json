@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "type": "module",
   "description": "Tier-based tool routing — makes OpenClaw work on any model from 0.5B to 400B+",
-  "author": "Yantrikos",
+  "author": "Pranab Sarkar",
   "license": "MIT",
   "main": "dist/index.js",
   "files": [
