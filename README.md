@@ -10,6 +10,9 @@
 
 ---
 
+A 1.5B model shown all 80 tools picks the right one half the time — not
+because it can't call tools, but because it can't find them.
+
 ```bash
 pip install yantrikos-sdk
 ```
@@ -217,6 +220,7 @@ Tools export as OpenAI/Ollama native format — ready for `/api/chat`:
 ```python
 from yantrikos import to_native_tool, Tier
 
+my_tool = MyRegisteredTool()  # instantiate the @register'd class — to_native_tool needs an instance
 native = to_native_tool(my_tool, Tier.S)
 # {
 #   "type": "function",
