@@ -323,8 +323,16 @@ Other agent infrastructure by the same author:
   re-prefilled on every request.
 - [yantrikdb](https://github.com/yantrikos/yantrikdb) — cognitive memory
   engine for agents: temporal decay, contradiction detection, consolidation.
+- [yantrikdb-server](https://github.com/yantrikos/yantrikdb-server) — that
+  engine as a Rust library, MCP server, or HTTP cluster.
 - [yantrikdb-mcp](https://github.com/yantrikos/yantrikdb-mcp) — that memory as
   an MCP server for Claude Code, Cursor and Windsurf.
+- [yantrikdb-client](https://github.com/yantrikos/yantrikdb-client) — Python
+  client SDK for YantrikDB over HTTP.
+- [yantrikdb-hermes-plugin](https://github.com/yantrikos/yantrikdb-hermes-plugin) —
+  YantrikDB memory provider for NousResearch/hermes-agent.
+- [langchain-yantrikdb](https://github.com/yantrikos/langchain-yantrikdb) —
+  YantrikDB as a LangChain VectorStore and ChatMessageHistory.
 - [yantrik-memory](https://github.com/yantrikos/yantrik-memory) —
   framework-agnostic Python memory layer with traits and bond evolution.
 - [truenas-mcp](https://github.com/spranab/truenas-mcp) — 278 actions behind
